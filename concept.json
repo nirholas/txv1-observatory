@@ -2,7 +2,7 @@
   "slug": "txv1-observatory",
   "name": "TXv1 Observatory",
   "kind": "trend",
-  "description": "Prepare live-network queries that track v1 adoption, size, fees, and failure rates.",
+  "description": "Static browser tool that wraps query lines (cluster, version, minBytes, window) in a SHA-256 hashed JSON envelope with a fixed maxSupportedTransactionVersion 1 field and a 4,096-byte Solana v1 meter. It queries no network and computes no adoption, fee or failure statistics.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

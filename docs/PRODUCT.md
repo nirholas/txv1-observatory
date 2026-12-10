@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Prepare live-network queries that track v1 adoption, size, fees, and failure rates.
+Wrap `key=value` query lines in a hashed JSON envelope with a constant `maxSupportedTransactionVersion: 1` field and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not query a network or compute statistics.
 
 ## User flow
 
